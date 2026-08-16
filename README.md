@@ -7,7 +7,7 @@ Junior web developer from Tétouan, Morocco. I build **responsive websites and i
 🌱 Learning: JavaScript deeper, React, and how to turn my pages into real products people use.
 
 💬 Arabic (native) · a bit of English
-📫 [Email me](mailto:abderahmann627@gmail.com)
+📫 [Email me](mailto:abderahmann627@gmail.com) · [LinkedIn](https://linkedin.com/in/abde-rahman-houdda) · [Mostaql](https://mostaql.com/u/abde_houdda)
 
 ---
 
